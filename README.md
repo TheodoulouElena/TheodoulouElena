@@ -24,10 +24,16 @@ Turning complex datasets into meaningful insights through statistical analysis, 
 
 **MSc Capstone | December 2026**
 
-- Developing predictive models to estimate probability of default (PD) using financial data.
-- Exploring statistical and machine learning techniques for credit risk assessment.
+An industry-based capstone project focused on applying
+machine learning to financial credit risk assessment.
 
-**Focus:** Financial Analytics, Machine Learning, Predictive Modelling
+- Developed predictive models to estimate probability of default (PD) using financial data.
+- Applied statistical and machine learning techniques for credit risk assessment.
+- Investigated model interpretability through explainable AI techniques.
+
+**Focus:** Financial Analytics, Machine Learning, Predictive Modelling, Explainable AI.
+
+**Data & Code Availability:** The source code and financial datasets are not publicly available.
 
 ---
 
