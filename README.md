@@ -31,7 +31,7 @@ Turning complex datasets into meaningful insights through statistical analysis, 
 
 ---
 
-### 2. Airbnb Price Prediction — Barcelona
+### 2. [Airbnb Price Prediction — Barcelona](https://github.com/TheodoulouElena/airbnb-barcelona-big-data)
 
 **Big Data Analytics | May 2026**
 
