@@ -45,7 +45,7 @@ Turning complex datasets into meaningful insights through statistical analysis, 
 
 ---
 
-### 3. European Airports — Power BI Dashboard
+### 3. [European Airports — Power BI Dashboard](https://github.com/TheodoulouElena/european-airports-power-bi)
 
 **Data Visualisation | December 2026**
 
